@@ -48,6 +48,8 @@ Or via FTP (FileZilla etc.): connect → drag the extracted linktree/ contents i
 4. Toggle the power button to show/hide a link without deleting it
 5. View your live page at https://yourdomain.com/
 
+<img width="723" height="421" alt="image" src="https://github.com/user-attachments/assets/e7f8defc-2d13-4155-b93d-4dc9d284d28b" />
+
 **Free webhosting**
 1. **InfinityFree** (recommended): Offers unlimited bandwidth, 5GB of disk space, and zero forced ads. Includes an auto-installer for WordPress and your own custom domains.FreeHosting: Provides unmetered bandwidth and 10GB of storage on a free plan, ideal for users who want a standard cPanel interface.AwardSpace: A great beginner-friendly host that gives you free subdomains, 1GB of disk space, and 5GB of bandwidth.Freehostia: Uses a cluster technology designed to prevent server lag. Features pre-installed WordPress tools and a dedicated control panel.
 2. **Wix**: A comprehensive, drag-and-drop site builder that includes free, secure web hosting, though your site will display aWix branded subdomain and banner ad.Google Sites: A 100% free, minimalist website builder from Google. Perfect for simple portfolios or team pages, with built-in SSL and custom domain mapping.
@@ -56,4 +58,4 @@ Or via FTP (FileZilla etc.): connect → drag the extracted linktree/ contents i
 5. **Netlify**: A premium platform for modern, JavaScript-heavy frontends (Jamstack) that provides free continuous deployment, custom domain support, and serverless functions.
 6. **Vercel**: Excellent for frontend developers and frameworks like Next.js. Offers blazing-fast static and edge-rendered serverless hosting at no cost for hobbyists.
 
-<img width="723" height="421" alt="image" src="https://github.com/user-attachments/assets/e7f8defc-2d13-4155-b93d-4dc9d284d28b" />
+
